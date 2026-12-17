@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /dyakuyemo/
+Sitemap: https://ideapack.com.ua/sitemap.xml

@@ -1,0 +1,2783 @@
+{
+ "laminovani-pakety": {
+  "h1": "Ламіновані пакети",
+  "pages": 3,
+  "items": [
+   {
+    "url": "/10kh5kh15-bilyi/",
+    "img": "/content/images/27/356x356l85nn0/75904386837413.jpeg",
+    "name": "10х5х15 білий",
+    "price": 19.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/10kh5kh15-rozhevyi-laminovanyi-papir/",
+    "img": "/content/images/35/356x356l85nn0/10kh5kh15-rozhevyi-laminovanyi-papir-45552126902527.jpg",
+    "name": "10х5х15 рожевий",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/10kh5kh15-chervonyi/",
+    "img": "/content/images/20/356x356l85nn0/copy_19kh19kh12-chornyi-75845461042752.jpg",
+    "name": "10х5х15 червоний",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/10kh5kh15-paperovyi-paket-blakytnyi/",
+    "img": "/content/images/6/356x356l85nn0/10kh5kh15-paperovyi-paket-blakytnyi-97191533466404.jpg",
+    "name": "10х5х15 паперовий пакет блакитний",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/10kh5kh15-chornyi-laminovanyi-papir/",
+    "img": "/content/images/2/356x356l85nn0/59688681524400.jpeg",
+    "name": "10х5х15 чорний",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh20kh8-bilyi/",
+    "img": "/content/images/37/356x356l85nn0/91366204324367.jpeg",
+    "name": "15х20х8 білий",
+    "price": 25.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh20kh8-rozhevyi-laminovanyi-papir/",
+    "img": "/content/images/41/356x356l85nn0/85393799079612.jpeg",
+    "name": "15х20х8 рожевий",
+    "price": 30.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh20kh8-chornyi-laminovanyi-papir/",
+    "img": "/content/images/8/356x356l85nn0/24644669373027.jpeg",
+    "name": "15х20х8 чорний",
+    "price": 30.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/copy_19kh19kh12-chervonyi/",
+    "img": "/content/images/25/356x356l85nn0/copy_19kh19kh12-chervonyi-92139709358114.jpg",
+    "name": "15х8х20 паперовий пакет червоний",
+    "price": 30.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh8kh20-paperovyi-paket-blakytnyi/",
+    "img": "/content/images/8/356x356l85nn0/15kh8kh20-paperovyi-paket-blakytnyi-61604506131178.jpg",
+    "name": "15х8х20 паперовий пакет блакитний",
+    "price": 30.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/16kh22kh6-bilyi/",
+    "img": "/content/images/45/356x356l85nn0/78021281327249.jpeg",
+    "name": "16х22х6 білий",
+    "price": 25.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/16kh22kh6-rozhevyi/",
+    "img": "/content/images/23/356x356l85nn0/16kh22kh6-rozhevyi-92718181039466.jpg",
+    "name": "16х22х6 рожевий",
+    "price": 30.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/16kh22kh6-chornyi-laminovanyi-papir/",
+    "img": "/content/images/19/356x356l85nn0/69136132648863.jpeg",
+    "name": "16х22х6 чорний",
+    "price": 30.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/17kh23kh65-bilyi/",
+    "img": "/content/images/20/356x356l85nn0/copy_50kh35kh15-bilyi-57963019326070.jpg",
+    "name": "17х23х6,5 з вирубною ручкою білий ламінований",
+    "price": 22.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "без стрічки"
+    ]
+   },
+   {
+    "url": "/19kh19kh12-bilyi/",
+    "img": "/content/images/14/356x356l85nn0/41381350602655.jpg",
+    "name": "19х19х12 білий",
+    "price": 45.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh19kh12-rozhevyi/",
+    "img": "/content/images/15/356x356l85nn0/copy_19kh19kh12-bilyi-27140183506020.jpg",
+    "name": "19х19х12 рожевий",
+    "price": 50.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh19kh12-chervonyi/",
+    "img": "/content/images/23/356x356l85nn0/17153356746747.jpg",
+    "name": "19х19х12 паперовий пакет червоний",
+    "price": 50.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh19kh12-paperovyi-paket-blakytnyi/",
+    "img": "/content/images/9/356x356l85nn0/19kh19kh12-paperovyi-paket-blakytnyi-43081505567004.jpg",
+    "name": "19х19х12 паперовий пакет блакитний",
+    "price": 50.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh19kh12-chornyi/",
+    "img": "/content/images/16/356x356l85nn0/43831345202660.jpg",
+    "name": "19х19х12 чорний",
+    "price": 50.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh14kh10-bilyi/",
+    "img": "/content/images/4/356x356l85nn0/38753646260382.jpeg",
+    "name": "20х14х10 білий",
+    "price": 30.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "pakety-z-dyzainerskoho-kartonu": {
+  "h1": "Пакети з дизайнерського картону",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/10kh5kh15-chornyi/",
+    "img": "/content/images/25/356x356l85nn0/58577184125842.jpeg",
+    "name": "10х5х15 чорний",
+    "price": 30.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/12kh43kh9-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/36/356x356l85nn0/41226579297051.jpeg",
+    "name": "12х43х9 чорний",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh20kh8-1-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/28/356x356l85nn0/27379507122043.jpeg",
+    "name": "15х20х8 чорний",
+    "price": 35.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/16kh22kh6-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/8/356x356l85nn0/97210241049840.jpeg",
+    "name": "16х22х6 чорний",
+    "price": 35.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/16kh23kh13/",
+    "img": "/content/images/21/356x356l85nn0/29505766911174.jpeg",
+    "name": "16х23х13 чорний",
+    "price": 53.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh14kh10-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/44/356x356l85nn0/48413541811014.jpeg",
+    "name": "20х14х10 чорний",
+    "price": 35.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/22kh27kh8-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/21/356x356l85nn0/49177693883214.jpeg",
+    "name": "22х27х8 чорний",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh23kh6-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/26/356x356l85nn0/85668448001494.jpeg",
+    "name": "30х23х6 чорний",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/35kh35kh15-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/38/356x356l85nn0/13340662830348.jpeg",
+    "name": "35х35х15 чорний",
+    "price": 95.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh30kh16-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/13/356x356l85nn0/93033569108371.jpeg",
+    "name": "40х30х16 чорний",
+    "price": 96.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/44kh35kh10-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/16/356x356l85nn0/88862664727135.jpeg",
+    "name": "44х35х10 чорний",
+    "price": 95.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/51kh35kh11-chornyi-dyzainerskyi-karton/",
+    "img": "/content/images/19/356x356l85nn0/70121220762374.jpeg",
+    "name": "51х35х11 чорний",
+    "price": 96.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "pakety-z-kraft-kartonu": {
+  "h1": "Пакети з крафт-картону",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/10kh5kh15-buryi-kraft-karton/",
+    "img": "/content/images/8/356x356l85nn0/27193451681024.jpeg",
+    "name": "10х5х15 коричневий",
+    "price": 12.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh20kh8-buryi-kraft-karton/",
+    "img": "/content/images/4/356x356l85nn0/17113237073942.jpeg",
+    "name": "15х20х8 коричневий",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/16kh22kh6-buryi-kraft-karton/",
+    "img": "/content/images/42/356x356l85nn0/58167581082454.jpeg",
+    "name": "16х22х6 коричневий",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh14kh10-korychnevyi/",
+    "img": "/content/images/28/356x356l85nn0/30245321141538.jpeg",
+    "name": "20х14х10 коричневий",
+    "price": 25.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh20kh8-korychnevyi/",
+    "img": "/content/images/11/356x356l85nn0/20kh20kh8-korychnevyi-23797924964602.jpg",
+    "name": "20х20х8 паперовий пакетз крафт-картону",
+    "price": 23.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/22kh27kh8-buryi-kraft-karton/",
+    "img": "/content/images/44/356x356l85nn0/77885776613726.jpeg",
+    "name": "22х27х8 коричневий",
+    "price": 30.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/23kh34kh8-korychnevyi/",
+    "img": "/content/images/46/356x356l85nn0/51417586653016.jpeg",
+    "name": "23х34х8 коричневий",
+    "price": 35.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh23kh6-korychnevyi/",
+    "img": "/content/images/45/356x356l85nn0/20602508504874.jpeg",
+    "name": "30х23х6 коричневий",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/35kh25kh10-buryi-kraft-karton/",
+    "img": "/content/images/10/356x356l85nn0/56207926075311.jpeg",
+    "name": "35х25х10 коричневий",
+    "price": 38.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/35kh35kh15-korychnevyi/",
+    "img": "/content/images/37/356x356l85nn0/60020522610191.jpeg",
+    "name": "35х35х15 паперовий пакет коричневий",
+    "price": 43.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh30kh16-korychnevyi/",
+    "img": "/content/images/12/356x356l85nn0/46153964310599.jpeg",
+    "name": "40х30х16 коричневий",
+    "price": 50.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/44kh35kh10-buryi-kraft-karton/",
+    "img": "/content/images/15/356x356l85nn0/95397235925774.jpeg",
+    "name": "44х35х10 коричневий",
+    "price": 52.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "попереднє замовлення"
+    ]
+   },
+   {
+    "url": "/51kh35kh11-korychnevyi/",
+    "img": "/content/images/18/356x356l85nn0/56724614912823.jpeg",
+    "name": "51х35х11 коричневий",
+    "price": 54.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "попереднє замовлення"
+    ]
+   }
+  ]
+ },
+ "kraft-pakety-z-ruchkamy": {
+  "h1": "Крафт-пакети з ручками",
+  "pages": 2,
+  "items": [
+   {
+    "url": "/15kh9kh24-z-ruchkamy/4472/",
+    "img": "/content/images/23/356x356l85nn0/15kh9kh24-z-ruchkamy4472-74512613263923.jpg",
+    "name": "Паперовий пакет з ручками 15х9х24 білий крафт(уп.50 шт)",
+    "price": 270.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh9kh24-z-ruchkamy/",
+    "img": "/content/images/31/356x356l85nn0/15kh9kh24-z-ruchkamy-19814054318386.jpg",
+    "name": "Паперовий пакет з ручками 15х9х24 чорний крафт(уп.50 шт)",
+    "price": 275.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/paperovyi-paket-z-ruchkamy-15kh9kh24-bordovyi-kraftup.50-sht/",
+    "img": "/content/images/3/356x356l85nn0/paperovyi-paket-z-ruchkamy-15kh9kh24-bordovyi-kraftup.50-sht-92688394309887.jpg",
+    "name": "Паперовий пакет з ручками 15х9х24 бордовий крафт(уп.50 шт)",
+    "price": 292.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/18kh85kh22-z-ruchkamy/",
+    "img": "/content/images/13/356x356l85nn0/73370504359362.jpeg",
+    "name": "Паперовий пакет з ручками 18х8,5х22 бурий крафт(уп.50 шт)",
+    "price": 270.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh12kh28-z-ruchkamy/2526/",
+    "img": "/content/images/27/356x356l85nn0/17464517522390.jpeg",
+    "name": "Паперовий пакет з ручками 19х12х28 білий крафт(уп. 50 шт)",
+    "price": 314.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh12kh28-z-ruchkamy/",
+    "img": "/content/images/23/356x356l85nn0/37121951660482.jpeg",
+    "name": "Паперовий пакет з ручками 19х12х28 бурий крафт(уп. 50 шт)",
+    "price": 264.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh12kh28-z-ruchkamy/4474/",
+    "img": "/content/images/25/356x356l85nn0/19kh12kh28-z-ruchkamy4474-32215541519655.jpg",
+    "name": "Паперовий пакет з ручками 19х12х28 рожевий крафт(уп.50 шт)",
+    "price": 336.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh12kh28-z-ruchkamy/3931/",
+    "img": "/content/images/32/356x356l85nn0/19kh12kh28-z-ruchkamy3931-23016461098188.jpg",
+    "name": "Паперовий пакет з ручками 19х12х28 чорний крафт(уп.50 шт)",
+    "price": 319.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/paperovyi-paket-z-ruchkamy-19kh12kh28-bordovyi-kraftup.50-sht/",
+    "img": "/content/images/4/356x356l85nn0/paperovyi-paket-z-ruchkamy-19kh12kh28-bordovyi-kraftup.50-sht-65944732493334.jpg",
+    "name": "Паперовий пакет з ручками 19х12х28 бордовий крафт(уп.50 шт)",
+    "price": 345.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh9kh22-z-ruchkamy/",
+    "img": "/content/images/14/356x356l85nn0/77073152539144.jpeg",
+    "name": "Паперовий пакет з ручками 20х10х22 білий крафт(уп.50 шт)",
+    "price": 286.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh9kh22-z-ruchkamy/4476/",
+    "img": "/content/images/27/356x356l85nn0/20kh9kh22-z-ruchkamy4476-23022076957680.jpg",
+    "name": "Паперовий пакет з ручками 19х12х23 бурий крафт(уп.50 шт)",
+    "price": 253.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/22kh12kh28-z-ruchkamy/",
+    "img": "/content/images/24/356x356l85nn0/74558833678545.jpeg",
+    "name": "Паперовий пакет з ручками 22х12х28 бурий крафт(уп.50 шт)",
+    "price": 264.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/26kh13kh32-z-ruchkamy/",
+    "img": "/content/images/28/356x356l85nn0/12543216127068.jpeg",
+    "name": "Паперовий пакет з ручками 26х13х32 білий крафт(уп.50 шт)",
+    "price": 350.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/24kh11kh32-z-ruchkamy/",
+    "img": "/content/images/27/356x356l85nn0/13608079301799.jpeg",
+    "name": "Паперовий пакет з ручками 26х13х32 бурий крафт(уп.50 шт)",
+    "price": 297.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/26kh15kh35-z-ruchkamy/516/",
+    "img": "/content/images/17/356x356l85nn0/66796574799978.jpeg",
+    "name": "Паперовий пакет з ручками 26х15х35 білий крафт(уп.50 шт)",
+    "price": 483.5,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/26kh15kh35-z-ruchkamy/",
+    "img": "/content/images/16/356x356l85nn0/47244104106101.jpeg",
+    "name": "Паперовий пакет з ручками 26х15х35 бурий крафт(уп.50 шт)",
+    "price": 319.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/26kh15kh35-z-ruchkamy/3932/",
+    "img": "/content/images/33/356x356l85nn0/26kh15kh35-z-ruchkamy3932-86470608915404.jpg",
+    "name": "Паперовий пакет з ручками 26х15х35 чорний крафт(уп.50 шт)",
+    "price": 374.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/paperovyi-paket-z-ruchkamy-26kh15kh35-bordovyi-kraftup.50-sht/",
+    "img": "/content/images/5/356x356l85nn0/paperovyi-paket-z-ruchkamy-26kh15kh35-bordovyi-kraftup.50-sht-96959626537777.jpg",
+    "name": "Паперовий пакет з ручками 26х15х35 бордовий крафт(уп.50 шт)",
+    "price": 427.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/32kh15kh30-z-ruchkamy/",
+    "img": "/content/images/11/356x356l85nn0/32kh15kh30-z-ruchkamy-53777681979849.jpg",
+    "name": "Паперовий пакет з ручками 32х15х30 бурий крафт(уп. 50 шт)",
+    "price": 330.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/32kh15kh42-z-ruchkamy/928/",
+    "img": "/content/images/29/356x356l85nn0/39495902075145.jpeg",
+    "name": "Паперовий пакет з ручками 32х15х42 білий крафт(уп.50 шт)",
+    "price": 484.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "kraft-pakety-bez-ruchok": {
+  "h1": "Крафт-пакети без ручок",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/12kh85kh25-bez-ruchok/",
+    "img": "/content/images/30/356x356l85nn0/12kh85kh25-bez-ruchok-38789800759283.jpg",
+    "name": "Паперовий пакет без ручок 13х8х25 бурий крафт (уп. 100 шт)",
+    "price": 165.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh9kh24-bez-ruchok/",
+    "img": "/content/images/32/356x356l85nn0/60682729521627.jpeg",
+    "name": "Паперовий пакет без ручок 15х9х24 білий крафт(уп. 100 шт)",
+    "price": 264.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/17kh12kh28-bez-ruchok/",
+    "img": "/content/images/31/356x356l85nn0/87773998407170.jpeg",
+    "name": "Паперовий пакет без ручок 17х12х28 бурий крафт(уп. 100 шт)",
+    "price": 121.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh12kh28-bez-ruchok/",
+    "img": "/content/images/33/356x356l85nn0/23256457892766.jpeg",
+    "name": "Паперовий пакет без ручок 19х11х28 білий крафт(уп. 100 шт)",
+    "price": 374.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/22kh12kh28-bez-ruchok/",
+    "img": "/content/images/32/356x356l85nn0/44437765146020.jpeg",
+    "name": "Паперовий пакет без ручок 22х12х28 бурий крафт(уп. 100 шт)",
+    "price": 297.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/26kh15kh35-100-bez-ruchok/",
+    "img": "/content/images/34/356x356l85nn0/27126250582951.jpeg",
+    "name": "Паперовий пакет без ручок 26х15х35 білий крафт(уп. 100 шт)",
+    "price": 528.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/26kh15kh35-bez-ruchok/",
+    "img": "/content/images/33/356x356l85nn0/66392170835017.jpeg",
+    "name": "Паперовий пакет без ручок 26х15х35 бурий крафт(уп. 100 шт)",
+    "price": 374.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/32kh15kh35-bez-ruchok/",
+    "img": "/content/images/34/356x356l85nn0/50616910022587.jpeg",
+    "name": "Паперовий пакет без ручок 32х15х35 бурий крафт(уп.100 шт.)",
+    "price": 418.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/32kh15kh38-bez-ruchok/",
+    "img": "/content/images/30/356x356l85nn0/15318294115828.jpeg",
+    "name": "Паперовий пакет без ручок 32х15х38 бурий крафт(уп.100 шт.)",
+    "price": 440.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/32kh15kh42-bez-ruchok/",
+    "img": "/content/images/35/356x356l85nn0/47599257390790.jpeg",
+    "name": "Паперовий пакет без ручок 32х15х42 білий крафт(уп. 100 шт)",
+    "price": 660.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/32kh15kh42-bez-ruchok/4477/",
+    "img": "/content/images/28/356x356l85nn0/32kh15kh42-bez-ruchok4477-44803685504218.jpg",
+    "name": "Паперовий пакет без ручок 32х15х42 бурий крафт(уп. 100 шт)",
+    "price": 473.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "pakety-banan": {
+  "h1": "Пакети банан",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/20kh30-bilyi/",
+    "img": "/content/images/15/356x356l85nn0/70438456631067.jpeg",
+    "name": "20х30 білий(уп.100 шт)",
+    "price": 230.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh30-prozoryi/",
+    "img": "/content/images/12/356x356l85nn0/99809395998567.jpeg",
+    "name": "20х30 прозорий(уп.100 шт)",
+    "price": 230.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh30-rozhevyi/",
+    "img": "/content/images/10/356x356l85nn0/23414086175997.jpeg",
+    "name": "20х30 рожевий(уп. 100 шт)",
+    "price": 215.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh30-chornyi/",
+    "img": "/content/images/11/356x356l85nn0/51412247710329.jpeg",
+    "name": "20х30 чорний(уп. 100 шт)",
+    "price": 215.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh65kh30-prozoryi-matovyiup.-50-sht/",
+    "img": "/content/images/18/356x356l85nn0/30kh65kh30-prozoryi-matovyiup.-50-sht-88329973710497.jpg",
+    "name": "30х6,5х30 прозорий матовий(уп. 50 шт)",
+    "price": 160.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh30-bilyiup.-100-sht/",
+    "img": "/content/images/4/356x356l85nn0/30kh30-bilyiup.-100-sht-47024720070380.jpg",
+    "name": "30х30 білий(уп. 100 шт)",
+    "price": 300.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh30-matovyiup.-100-sht-prozoryi/",
+    "img": "/content/images/21/356x356l85nn0/40kh40-prozoryi-ekonom-21018560456292.jpg",
+    "name": "30х30 матовий(уп. 100 шт) прозорий",
+    "price": 300.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh30-prozoryi/",
+    "img": "/content/images/20/356x356l85nn0/30kh30-prozoryi-30240463965296.jpg",
+    "name": "30х30 прозорий(уп.100 шт)",
+    "price": 300.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh40-bilyi/",
+    "img": "/content/images/22/356x356l85nn0/66172702588247.jpeg",
+    "name": "30х40 білий(уп.100 шт)",
+    "price": 400.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh40-prozoryi/",
+    "img": "/content/images/21/356x356l85nn0/30kh40-prozoryi-33948534404282.jpg",
+    "name": "30х40 прозорий(уп.100 шт)",
+    "price": 435.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh40-chornyi/",
+    "img": "/content/images/14/356x356l85nn0/68821558952614.jpeg",
+    "name": "30х40 чорний(уп. 100 шт)",
+    "price": 470.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh8kh40-prozoryi-matovyiup.-50-sht/",
+    "img": "/content/images/21/356x356l85nn0/99853360400141.jpeg",
+    "name": "30х8х40 прозорий матовий(уп. 50 шт)",
+    "price": 230.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh50-bilyi/",
+    "img": "/content/images/18/356x356l85nn0/35828754295921.jpeg",
+    "name": "40х50 білий(уп.100 шт)",
+    "price": 735.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh50-prozoryi/",
+    "img": "/content/images/5/356x356l85nn0/93063726463374.jpeg",
+    "name": "40х50 прозорий(уп.100 шт)",
+    "price": 660.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh50-chornyi/",
+    "img": "/content/images/17/356x356l85nn0/33677855223093.jpeg",
+    "name": "40х50 чорний(уп. 100 шт)",
+    "price": 700.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh10kh50-prozoryi-matovyiup.-50-sht/",
+    "img": "/content/images/22/356x356l85nn0/40kh10kh50-prozoryi-30583024851871.jpg",
+    "name": "40х10х50 прозорий матовий(уп. 50 шт)",
+    "price": 205.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/58kh48-bilyi/",
+    "img": "/content/images/19/356x356l85nn0/58kh48-bilyi-68029978048624.jpg",
+    "name": "58х48 білий(уп.100 шт)",
+    "price": 970.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/58kh48-prozoryi/",
+    "img": "/content/images/13/356x356l85nn0/58kh48-prozoryi-36748349144012.jpg",
+    "name": "58х48 прозорий(уп.100 шт)",
+    "price": 900.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/60kh60-bilyi/",
+    "img": "/content/images/36/356x356l85nn0/60kh60-bilyi-13521196812125.jpg",
+    "name": "60х60 білий(уп.100 шт)",
+    "price": 1117.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "pakety-petlia": {
+  "h1": "Пакети петля",
+  "pages": 1,
+  "items": []
+ },
+ "pakety-maika": {
+  "h1": "Пакети майка",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/30kh8kh45-prozoryi/",
+    "img": "/content/images/6/356x356l85nn0/44776136315469.jpeg",
+    "name": "30х7х50 прозорий(уп.50 шт)",
+    "price": 265.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh85kh60-prozoryi/",
+    "img": "/content/images/17/356x356l85nn0/71612456629340.jpeg",
+    "name": "40х8,5х60 прозорий(уп.50 шт)",
+    "price": 417.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "kurierski-polietylenovi-pakety": {
+  "h1": "Кур'єрські поліетиленові пакети",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/125kh19kh4-a6-bez-karmanu/",
+    "img": "/content/images/22/356x356l85nn0/61778208763481.jpeg",
+    "name": "12,5х19х4 (А6) без карману(уп. 100 шт)",
+    "price": 70.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/19kh25kh4-a5-bez-karmanu/",
+    "img": "/content/images/23/356x356l85nn0/79943258714920.jpeg",
+    "name": "19х25х4 (А5) без карману(уп. 100 шт)",
+    "price": 150.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/24kh32kh4-a4-bez-karmanu/",
+    "img": "/content/images/24/356x356l85nn0/87820928090688.jpeg",
+    "name": "24х32х4 (А4) без карману(уп. 100 шт)",
+    "price": 180.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/25kh36kh4-a4-bez-karmanu/",
+    "img": "/content/images/7/356x356l85nn0/95086220045305.jpeg",
+    "name": "25х36х4 (А4+) без карману(уп. 100 шт)",
+    "price": 190.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh40kh4-a3-bez-karmanu/",
+    "img": "/content/images/25/356x356l85nn0/57171102622359.jpeg",
+    "name": "30х40х4 (А3) без карману(уп. 100 шт)",
+    "price": 362.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/38kh40kh4a3-bez-karmanu/",
+    "img": "/content/images/37/356x356l85nn0/84221341340820.jpeg",
+    "name": "38х40х4(А3+) без карману(уп. 100 шт)",
+    "price": 435.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/60kh40kh4-a2-bez-karmanu/",
+    "img": "/content/images/26/356x356l85nn0/59553716133139.jpeg",
+    "name": "40х60х4 (А2) без карману(уп. 100 шт)",
+    "price": 600.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/50kh50kh4a2-bez-karmanu/",
+    "img": "/content/images/8/356x356l85nn0/81103736576302.jpeg",
+    "name": "50х50х4(А2) без карману(уп. 100 шт)",
+    "price": 510.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/60kh40kh4-a2-bez-karmanu-100/",
+    "img": "/content/images/22/356x356l85nn0/83024272238744.jpeg",
+    "name": "40х60х4 (А2) без карману(уп. 100 шт)",
+    "price": 600.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh40kh4-a3-bez-karmanu-/4469/",
+    "img": "/content/images/20/356x356l85nn0/26612541275066.jpeg",
+    "name": "30х40х4 (А3) з ручкою, без карману(уп. 100 шт)",
+    "price": 410.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/38kh40kh4a3-bez-karmanu-/4470/",
+    "img": "/content/images/21/356x356l85nn0/54727767480366.jpeg",
+    "name": "38х40х4(А3+) без карману(уп. 100 шт)",
+    "price": 470.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "polipropilenovi-paketi": {
+  "h1": "Поліпропіленові пакети",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/200kh30040kl-100/",
+    "img": "/content/images/44/356x356l85nn0/36761723968448.jpeg",
+    "name": "200х300+40кл(уп.100 шт)",
+    "price": 100.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/250kh35040kl-100/",
+    "img": "/content/images/1/356x356l85nn0/78043845130498.jpeg",
+    "name": "250х350+40кл(уп. 100 шт)",
+    "price": 185.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/300kh40040kl-100/",
+    "img": "/content/images/8/356x356l85nn0/91109344703785.jpeg",
+    "name": "300х400+40кл(уп. 100 шт)",
+    "price": 229.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/350kh45040kl-100/",
+    "img": "/content/images/15/356x356l85nn0/41922639037716.jpeg",
+    "name": "350х450+40кл(уп.100 шт)",
+    "price": 300.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/100kh150-mm20-klup.-100-sht/",
+    "img": "/content/images/23/356x356l85nn0/100kh150-mm20-klup.-100-sht-79819791634466.jpeg",
+    "name": "100х150 мм+20 кл(уп. 100 шт)",
+    "price": 40.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/400kh500-mm80-klup.-100-sht/",
+    "img": "/content/images/25/356x356l85nn0/400kh500-mm80-klup.-100-sht-26515949016636.jpeg",
+    "name": "400х500 мм+80 кл(уп. 100 шт)",
+    "price": 390.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "paketi-z-bigunkom": {
+  "h1": "Пакети з бігунком",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/25kh35-100/",
+    "img": "/content/images/6/356x356l85nn0/78690003267145.jpeg",
+    "name": "20х30 пакет з бігунком",
+    "price": 13.5,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/35kh45-100/",
+    "img": "/content/images/13/356x356l85nn0/35kh45-100-62262886078060.jpg",
+    "name": "30х40 пакет з бігунком",
+    "price": 15.5,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/14kh20-paket-z-bihunkom/",
+    "img": "/content/images/13/356x356l85nn0/14kh20-paket-z-bihunkom-77916324696483.jpg",
+    "name": "15х20 пакет з бігунком",
+    "price": 10.6,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh50-paket-z-bihunkom/",
+    "img": "/content/images/14/356x356l85nn0/40kh50-paket-z-bihunkom-25596949958792.jpg",
+    "name": "40х50 пакет з бігунком",
+    "price": 19.3,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/45kh60-paket-z-bihunkom/",
+    "img": "/content/images/15/356x356l85nn0/45kh60-paket-z-bihunkom-69555577317084.jpg",
+    "name": "35х45 пакет з бігунком",
+    "price": 17.4,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/30kh40-paket-z-bihunkom/",
+    "img": "/content/images/46/356x356l85nn0/30kh40-paket-z-bihunkom-56951256272422.jpg",
+    "name": "30х40 пакет з бігунком",
+    "price": 18.4,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/20kh30-paket-z-bihunkom/",
+    "img": "/content/images/47/356x356l85nn0/20kh30-paket-z-bihunkom-85833189125511.jpg",
+    "name": "20х30 пакет з бігунком",
+    "price": 13.5,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "golografichni-paketi": {
+  "h1": "Голографічні пакети",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/23kh32-1/",
+    "img": "/content/images/22/356x356l85nn0/23kh32-1-36162708133309.jpg",
+    "name": "22х32 голографічний пакет",
+    "price": 17.1,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/16kh24-holohrafichnyi-paket/",
+    "img": "/content/images/25/356x356l85nn0/16kh24-holohrafichnyi-paket-52161301233005.jpg",
+    "name": "16х24 голографічний пакет",
+    "price": 13.05,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/35kh40-holohrafichnyi-paket/",
+    "img": "/content/images/26/356x356l85nn0/35kh40-holohrafichnyi-paket-69368233103330.jpg",
+    "name": "35х40 голографічний пакет",
+    "price": 25.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh55-holohrafichnyi-paket-z-ruchkoiu/",
+    "img": "/content/images/27/356x356l85nn0/40kh55-holohrafichnyi-paket-z-ruchkoiu-31021584560985.jpg",
+    "name": "40х55 голографічний пакет з ручкою",
+    "price": 38.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "kartonni-korobky": {
+  "h1": "Картонні коробки",
+  "pages": 9,
+  "items": [
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/5702/",
+    "img": "/content/images/3/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerok5702-55830212469910.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/5703/",
+    "img": "/content/images/4/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerok5703-20927793745954.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 26.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/",
+    "img": "/content/images/5/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerok-52277629482727.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 26.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/6241/",
+    "img": "/content/images/42/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerokid-25310070877091.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 26.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/6286/",
+    "img": "/content/images/37/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerokid-39083200757762.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno/5623/",
+    "img": "/content/images/24/356x356l85nn0/105kh105kh3-kryshkadno5623-59214725969281.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno/5643/",
+    "img": "/content/images/44/356x356l85nn0/46185354815266.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno/5644/",
+    "img": "/content/images/45/356x356l85nn0/105kh105kh3-kryshkadno5644-56519772228828.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno/",
+    "img": "/content/images/47/356x356l85nn0/105kh105kh3-kryshkadno-12447499519689.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno-na-4-ry-tsukerky/6108/",
+    "img": "/content/images/9/356x356l85nn0/42061204572743.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno-na-4-ry-tsukerky/6287/",
+    "img": "/content/images/38/356x356l85nn0/105kh105kh3-kryshkadno-na-4-ry-tsukerky6287-87000880592662.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno-na-4-ry-tsukerky/6359/",
+    "img": "/content/images/10/356x356l85nn0/105kh105kh3-kryshkadno-na-4-ry-tsukerky6359-71982104659669.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 29.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno-na-4-ry-tsukerky/6360/",
+    "img": "/content/images/11/356x356l85nn0/105kh105kh3-kryshkadno-na-4-ry-tsukerky6360-71507386271364.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 16.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penalvikno-na-9-t-tsukerok/5622/",
+    "img": "/content/images/23/356x356l85nn0/145kh145kh3-penal5622-69708238650935.jpg",
+    "name": "14,5х14,5х3 пенал+вікно на 9-ть цукерок",
+    "price": 41.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penalvikno-na-9-t-tsukerok/5652/",
+    "img": "/content/images/3/356x356l85nn0/145kh145kh3-penal5652-43804125517760.jpg",
+    "name": "14,5х14,5х3 пенал+вікно на 9-ть цукерок",
+    "price": 41.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penal/5653/",
+    "img": "/content/images/4/356x356l85nn0/145kh145kh3-penal5653-25075018461007.jpg",
+    "name": "14,5х14,5х3 пенал+вікно на 9-ть цукерок",
+    "price": 25.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penal/5654/",
+    "img": "/content/images/5/356x356l85nn0/145kh145kh3-penal5654-51799274406081.jpg",
+    "name": "14,5х14,5х3 пенал+вікно на 9-ть цукерок",
+    "price": 25.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penalvikno-na-9-t-tsukerok/",
+    "img": "/content/images/49/356x356l85nn0/145kh145kh3-penalvikno-na-9-t-tsukerok-68030153286111.jpg",
+    "name": "14,5х14,5х3 пенал+вікно на 9-ть цукерок",
+    "price": 41.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penal-na-9-t-tsukerok/",
+    "img": "/content/images/44/356x356l85nn0/145kh145kh3-penal-na-9-t-tsukerok-69303585854767.jpg",
+    "name": "14,5х14,5х3 пенал на 9-ть цукерок",
+    "price": 22.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penal-na-9-t-tsukerok/6144/",
+    "img": "/content/images/45/356x356l85nn0/145kh145kh3-penal-na-9-t-tsukerokid-53528858114782.jpg",
+    "name": "14,5х14,5х3 пенал на 9-ть цукерок",
+    "price": 37.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "korobky-dlia-tsukerok": {
+  "h1": "Коробки для цукерок",
+  "pages": 3,
+  "items": [
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/5702/",
+    "img": "/content/images/3/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerok5702-55830212469910.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/5703/",
+    "img": "/content/images/4/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerok5703-20927793745954.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 26.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/",
+    "img": "/content/images/5/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerok-52277629482727.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 26.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/6241/",
+    "img": "/content/images/42/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerokid-25310070877091.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 26.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/228kh6kh3-penal-na-5-t-tsukerok/6286/",
+    "img": "/content/images/37/356x356l85nn0/228kh6kh3-penal-na-5-t-tsukerokid-39083200757762.jpg",
+    "name": "22,8х6х3 пенал на 5-ть цукерок",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno/5623/",
+    "img": "/content/images/24/356x356l85nn0/105kh105kh3-kryshkadno5623-59214725969281.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno/5643/",
+    "img": "/content/images/44/356x356l85nn0/46185354815266.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno/5644/",
+    "img": "/content/images/45/356x356l85nn0/105kh105kh3-kryshkadno5644-56519772228828.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno/",
+    "img": "/content/images/47/356x356l85nn0/105kh105kh3-kryshkadno-12447499519689.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno-na-4-ry-tsukerky/6108/",
+    "img": "/content/images/9/356x356l85nn0/42061204572743.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno-na-4-ry-tsukerky/6287/",
+    "img": "/content/images/38/356x356l85nn0/105kh105kh3-kryshkadno-na-4-ry-tsukerky6287-87000880592662.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno-na-4-ry-tsukerky/6359/",
+    "img": "/content/images/10/356x356l85nn0/105kh105kh3-kryshkadno-na-4-ry-tsukerky6359-71982104659669.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 29.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/105kh105kh3-kryshkadno-na-4-ry-tsukerky/6360/",
+    "img": "/content/images/11/356x356l85nn0/105kh105kh3-kryshkadno-na-4-ry-tsukerky6360-71507386271364.jpg",
+    "name": "10,5х10,5х3 кришка+дно на 4-ри цукерки",
+    "price": 16.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penalvikno-na-9-t-tsukerok/5622/",
+    "img": "/content/images/23/356x356l85nn0/145kh145kh3-penal5622-69708238650935.jpg",
+    "name": "14,5х14,5х3 пенал+вікно на 9-ть цукерок",
+    "price": 41.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penal/5653/",
+    "img": "/content/images/4/356x356l85nn0/145kh145kh3-penal5653-25075018461007.jpg",
+    "name": "14,5х14,5х3 пенал+вікно на 9-ть цукерок",
+    "price": 25.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penal/5654/",
+    "img": "/content/images/5/356x356l85nn0/145kh145kh3-penal5654-51799274406081.jpg",
+    "name": "14,5х14,5х3 пенал+вікно на 9-ть цукерок",
+    "price": 25.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penalvikno-na-9-t-tsukerok/",
+    "img": "/content/images/49/356x356l85nn0/145kh145kh3-penalvikno-na-9-t-tsukerok-68030153286111.jpg",
+    "name": "14,5х14,5х3 пенал+вікно на 9-ть цукерок",
+    "price": 41.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penal-na-9-t-tsukerok/",
+    "img": "/content/images/44/356x356l85nn0/145kh145kh3-penal-na-9-t-tsukerok-69303585854767.jpg",
+    "name": "14,5х14,5х3 пенал на 9-ть цукерок",
+    "price": 22.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penal-na-9-t-tsukerok/6144/",
+    "img": "/content/images/45/356x356l85nn0/145kh145kh3-penal-na-9-t-tsukerokid-53528858114782.jpg",
+    "name": "14,5х14,5х3 пенал на 9-ть цукерок",
+    "price": 37.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/145kh145kh3-penal-na-9-t-tsukerok/6145/",
+    "img": "/content/images/46/356x356l85nn0/145kh145kh3-penal-na-9-t-tsukerokid-21846905965275.jpg",
+    "name": "14,5х14,5х3 пенал на 9-ть цукерок",
+    "price": 37.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "korobky-dlia-bizhuterii-yuvelirnykh-prykras": {
+  "h1": "Коробки для біжутерії, ювелірних прикрас",
+  "pages": 2,
+  "items": [
+   {
+    "url": "/9kh9kh3-korobka-sumka/5665/",
+    "img": "/content/images/16/356x356l85nn0/54113915179893.jpg",
+    "name": "9х9х2,5 коробка-сумка",
+    "price": 25.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/9kh9kh3-korobka-sumka/5686/",
+    "img": "/content/images/37/356x356l85nn0/9kh9kh3-korobka-sumka5686-86035769877039.jpg",
+    "name": "9х9х2,5 коробка-сумка",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/9kh9kh3-korobka-sumka/6122/",
+    "img": "/content/images/23/356x356l85nn0/9kh9kh3-korobka-sumkaid-59044624554265.jpg",
+    "name": "9х9х2,5 коробка-сумка",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/9kh9kh3-korobka-sumka/6123/",
+    "img": "/content/images/24/356x356l85nn0/9kh9kh3-korobka-sumkaid-28038192471171.jpg",
+    "name": "9х9х2,5 коробка-сумка",
+    "price": 32.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/8kh8kh4zovnishnii-10kh10kh4-korobka-sumka/",
+    "img": "/content/images/6/356x356l85nn0/59610658330929.jpg",
+    "name": "8х8х4(зовнішній 10х10х4) коробка-сумка",
+    "price": 29.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/8kh8kh4zovnishnii-10kh10kh4-korobka-sumka/5706/",
+    "img": "/content/images/7/356x356l85nn0/16281217264611.jpg",
+    "name": "8х8х4(зовнішній 10х10х4) коробка-сумка",
+    "price": 29.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/8kh8kh4zovnishnii-10kh10kh4-korobka-sumka/5707/",
+    "img": "/content/images/8/356x356l85nn0/46047307608201.jpg",
+    "name": "8х8х4(зовнішній 10х10х4) коробка-сумка",
+    "price": 35.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/8kh8kh4zovnishnii-10kh10kh4-korobka-sumka/5709/",
+    "img": "/content/images/10/356x356l85nn0/17682416023736.jpg",
+    "name": "8х8х4(зовнішній 10х10х4) коробка-сумка",
+    "price": 35.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/12kh12kh4-korobka-sumka/",
+    "img": "/content/images/17/356x356l85nn0/12kh12kh4-korobka-sumka-38286286115606.jpg",
+    "name": "12х12х4 коробка-сумка",
+    "price": 35.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/12kh12kh4-korobka-sumka/5900/",
+    "img": "/content/images/1/356x356l85nn0/12kh12kh4-korobka-sumka5900-37972232629113.jpg",
+    "name": "12х12х4 коробка-сумка",
+    "price": 41.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/12kh12kh4-korobka-sumka/5901/",
+    "img": "/content/images/2/356x356l85nn0/12kh12kh4-korobka-sumka5901-33393504027112.jpg",
+    "name": "12х12х4 коробка-сумка",
+    "price": 41.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/12kh12kh4-korobka-sumka/5902/",
+    "img": "/content/images/3/356x356l85nn0/12kh12kh4-korobka-sumka5902-54853104141882.jpg",
+    "name": "12х12х4 коробка-сумка",
+    "price": 41.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh15kh5zovnishnii-17kh17kh5-korobka-sumka/5710/",
+    "img": "/content/images/11/356x356l85nn0/15kh15kh5zovnishnii-17kh17kh5-korobka-sumka5710-71953450862431.jpg",
+    "name": "15х15х5(зовнішній 17х17х5) коробка-сумка",
+    "price": 46.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh15kh5zovnishnii-17kh17kh5-korobka-sumka/",
+    "img": "/content/images/12/356x356l85nn0/15kh15kh5zovnishnii-17kh17kh5-korobka-sumka-49148242962025.jpg",
+    "name": "15х15х5(зовнішній 17х17х5) коробка-сумка",
+    "price": 58.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh15kh5zovnishnii-17kh17kh5-korobka-sumka/6128/",
+    "img": "/content/images/29/356x356l85nn0/15kh15kh5zovnishnii-17kh17kh5-korobka-sumkaid-11638213294595.jpg",
+    "name": "15х15х5(зовнішній 17х17х5) коробка-сумка",
+    "price": 58.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh12kh5-korobka-sumka/5667/",
+    "img": "/content/images/18/356x356l85nn0/15kh12kh5-korobka-sumka5667-87063389987381.jpg",
+    "name": "15х12х5 коробка-сумка",
+    "price": 36.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh12kh5-korobka-sumka/5668/",
+    "img": "/content/images/19/356x356l85nn0/15kh12kh5-korobka-sumka5668-95811098366388.jpg",
+    "name": "15х12х5 коробка-сумка",
+    "price": 46.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh12kh5-korobka-sumka/5687/",
+    "img": "/content/images/38/356x356l85nn0/15kh12kh5-korobka-sumka5687-70018778588168.jpg",
+    "name": "15х12х5 коробка-сумка",
+    "price": 46.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/6kh6kh3-kryshkadno/5610/",
+    "img": "/content/images/11/356x356l85nn0/20532689040716.jpg",
+    "name": "6х6х3 кришка+дно",
+    "price": 12.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/6kh6kh3-kryshkadno/5676/",
+    "img": "/content/images/27/356x356l85nn0/17605077370310.jpg",
+    "name": "6х6х3 кришка+дно",
+    "price": 12.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "korobki-z-mikrogofrokartonu": {
+  "h1": "Коробки з мікрогофрокартону",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/25kh20kh5-bilo-buryi/",
+    "img": "/content/images/3/356x356l85nn0/25kh20kh5-10-26423708217997.jpg",
+    "name": "25х20х5 біло-бурий",
+    "price": 11.5,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/35kh25kh7-1/",
+    "img": "/content/images/15/356x356l85nn0/35kh25kh7-1-51648448066714.jpg",
+    "name": "35х25х7 біло-бура",
+    "price": 18.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh30kh6-1/",
+    "img": "/content/images/47/356x356l85nn0/40kh30kh6-1-84336106081191.jpg",
+    "name": "40х30х6 біло-бура",
+    "price": 19.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh25kh10-1/",
+    "img": "/content/images/38/356x356l85nn0/40kh25kh10-1-61371147528820.jpg",
+    "name": "40х25х10 біло-бура",
+    "price": 23.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/24kh17kh10-10/",
+    "img": "/content/images/46/356x356l85nn0/24kh17kh10-10-69321159032739.jpg",
+    "name": "24х17х10 буро-бура",
+    "price": 10.7,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/25kh20kh5-1/3191/",
+    "img": "/content/images/42/356x356l85nn0/85668122441143.jpeg",
+    "name": "25х20х5 буро-бура",
+    "price": 11.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/35kh25kh7-10-/3208/",
+    "img": "/content/images/9/356x356l85nn0/35kh25kh7-10-3208-90242542596279.jpg",
+    "name": "35х25х7 буро-бура",
+    "price": 14.8,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh30kh6-1-/3223/",
+    "img": "/content/images/24/356x356l85nn0/40kh30kh6-1-3223-30174727534771.jpg",
+    "name": "40х30х6 буро-бура",
+    "price": 19.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/40kh25kh10-10-/3240/",
+    "img": "/content/images/41/356x356l85nn0/40kh25kh10-10-3240-69884062543166.jpg",
+    "name": "40х25х10 буро-бура",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/34kh24kh10-1/",
+    "img": "/content/images/6/356x356l85nn0/34kh24kh10-1-58277048463341.jpg",
+    "name": "34х24х10 біло-бура",
+    "price": 23.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/34kh24kh10-10-/3272/",
+    "img": "/content/images/23/356x356l85nn0/34kh24kh10-10-3272-19763346642205.jpg",
+    "name": "34х24х10 буро-бура",
+    "price": 18.6,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/10kh10kh10-1/",
+    "img": "/content/images/7/356x356l85nn0/87984009426189.jpeg",
+    "name": "10х10х10 біло-бура",
+    "price": 9.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/10kh10kh10-10/4124/",
+    "img": "/content/images/25/356x356l85nn0/63180624869763.jpeg",
+    "name": "10х10х10 буро-бура",
+    "price": 7.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh11kh5-1/",
+    "img": "/content/images/41/356x356l85nn0/64532041023881.jpeg",
+    "name": "15х11х5 біло-бура",
+    "price": 6.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/34kh34kh35-1/",
+    "img": "/content/images/42/356x356l85nn0/70545198104927.jpeg",
+    "name": "34х34х3,5 буро-бура",
+    "price": 6.9,
+    "old": "11.00",
+    "avail": null,
+    "labels": [
+     "−37%"
+    ]
+   },
+   {
+    "url": "/24kh17kh10-1-/4885/",
+    "img": "/content/images/36/356x356l85nn0/24kh17kh10-1-4885-72657884130319.jpg",
+    "name": "24х17х10 біло-бура",
+    "price": 13.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/29kh29kh115-10/",
+    "img": "/content/images/3/356x356l85nn0/29kh29kh115-10-35701421928936.jpg",
+    "name": "29х29х11,5 буро-бура",
+    "price": 22.8,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/29kh29kh115-1-/4917/",
+    "img": "/content/images/18/356x356l85nn0/29kh29kh115-1-4917-63781613191812.jpg",
+    "name": "29х29х11,5 біло-бура",
+    "price": 28.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/korobki-z-mikrogofrokartonu/6101/",
+    "img": "/content/images/2/356x356l85nn0/70238399928363.jpg",
+    "name": "15х11х5 буро-бура",
+    "price": 5.6,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "korobki-z-drukom": {
+  "h1": "Коробки з друком",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/9kh9kh25-kryshkadno-kvitkovyi-prynt-1/",
+    "img": "/content/images/38/356x356l85nn0/83881877843221.jpg",
+    "name": "9х9х2,5 кришка+дно \"Квітковий принт №1\"",
+    "price": 14.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/7kh7kh3-kryshkadno-kvitkovyi-prynt-1/",
+    "img": "/content/images/36/356x356l85nn0/7kh7kh3-kryshkadno-kvitkovyi-prynt-1-86839100378075.jpg",
+    "name": "7х7х3 кришка+дно \"Квітковий принт №1\"",
+    "price": 14.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/228kh6kh3-penal-bilyi-so-sweet-na-5-t-tsukerok-kvitkovyi-prynt-1/",
+    "img": "/content/images/32/356x356l85nn0/228kh6kh3-penal-bilyi-so-sweet-na-5-t-tsukerok-83503220222164.jpg",
+    "name": "22,8х6х3 пенал білий \"So sweet\" на 5-ть цукерок квітковий принт №1",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/228kh6kh3-penal-bezhevyi-so-sweet-na-5-t-tsukerok-kvitkovyi-prynt-2/",
+    "img": "/content/images/34/356x356l85nn0/copy_228kh6kh3-penal-bezhevyi-so-sweet-na-5-t-tsukerok-89586153114804.jpg",
+    "name": "22,8х6х3 пенал бежевий \"So sweet\" на 5-ть цукерок квітковий принт №2",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/15kh15kh7-tsilnokroiena-kvitkovyi-prynt-3/",
+    "img": "/content/images/42/356x356l85nn0/copy_15kh15kh7-tsilnokroiena-kvitkovyi-prynt-2-75375427377483.jpg",
+    "name": "15х15х7 цільнокроєна \"Квітковий принт №3\"",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком",
+     "без стрічки"
+    ]
+   },
+   {
+    "url": "/10kh10kh5-tsilnokroiena-kvitkovyi-prynt-3/",
+    "img": "/content/images/49/356x356l85nn0/10kh10kh5-tsilnokroiena-kvitkovyi-prynt-3-26826637936973.jpg",
+    "name": "10х10х5 цільнокроєна \"Квітковий принт №3\"",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком",
+     "без стрічки"
+    ]
+   },
+   {
+    "url": "/8kh8kh3-tsilnokroiena-kvitkovyi-prynt-3/",
+    "img": "/content/images/50/356x356l85nn0/8kh8kh3-tsilnokroiena-kvitkovyi-prynt-3-76777218354928.jpg",
+    "name": "8х8х3 цільнокроєна \"Квітковий принт №3\"",
+    "price": 17.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком",
+     "без стрічки"
+    ]
+   },
+   {
+    "url": "/15kh12kh5-samozbirna-korobka-sumka-polovi-kvity/",
+    "img": "/content/images/9/356x356l85nn0/69217508434022.jpg",
+    "name": "15х12х5 самозбірна коробка-сумка \"Польові квіти\"",
+    "price": 40.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/15kh12kh5-samozbirna-korobka-sumka-piony/",
+    "img": "/content/images/7/356x356l85nn0/19582674432729.jpg",
+    "name": "15х12х5 самозбірна коробка-сумка \"Піони\"",
+    "price": 40.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/15kh12kh5-samozbirna-korobka-sumka-krokusy/",
+    "img": "/content/images/8/356x356l85nn0/copy_15kh12kh5-samozbirna-korobka-sumka-piony-23791589701335.jpg",
+    "name": "15х12х5 самозбірна коробка-сумка \"Крокуси\"",
+    "price": 40.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/15kh12kh5-samozbirna-korobka-sumka-ukraina-sylna/",
+    "img": "/content/images/46/356x356l85nn0/37046376816112.jpg",
+    "name": "15х12х5 самозбірна коробка-сумка \"Україна сильна\"",
+    "price": 40.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/15kh12kh5-samozbirna-korobka-sumka-ptashka/",
+    "img": "/content/images/50/356x356l85nn0/17804898952950.jpg",
+    "name": "15х12х5 самозбірна коробка-сумка \"Пташка\"",
+    "price": 40.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/15kh12kh5-samozbirna-korobka-sumka-made-in-ukraine/",
+    "img": "/content/images/49/356x356l85nn0/49830327110780.jpg",
+    "name": "15х12х5 самозбірна коробка-сумка \"Made in Ukraine\"",
+    "price": 40.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/korobki-z-drukom/6036/",
+    "img": "/content/images/37/356x356l85nn0/59737586909649.jpg",
+    "name": "14х11х3,3 пенал бежевий \"So sweet\" на 6-ть цукерок квітковий принт №3",
+    "price": 18.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/14kh11kh33-penal-bezhevyi-so-sweet-na-6-t-tsukerok-kvitkovyi-prynt-no2/",
+    "img": "/content/images/36/356x356l85nn0/copy_14kh11kh33-penal-bezhevyi-so-sweet-na-6-t-tsukerok-89616192800898.jpg",
+    "name": "14х11х3,3 пенал бежевий \"So sweet\" на 6-ть цукерок квітковий принт №2",
+    "price": 25.2,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/145kh145kh3-penal-bezhevyi-so-sweet-na-9-t-tsukerok-kvitkovyi-prynt-no2/",
+    "img": "/content/images/42/356x356l85nn0/96460433020333.jpg",
+    "name": "14,5х14,5х3 пенал бежевий \"So sweet\" на 9-ть цукерок квітковий принт №2",
+    "price": 30.8,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/145kh145kh3-penal-bezhevyi-so-sweet-na-9-t-tsukerok-kvitkovyi-prynt-no1/",
+    "img": "/content/images/41/356x356l85nn0/copy_copy_14kh11kh33-penal-chervonyi-so-sweet-na-6-t-tsukerok-69796918585304.jpg",
+    "name": "14,5х14,5х3 пенал бежевий \"So sweet\" на 9-ть цукерок квітковий принт №1",
+    "price": 30.8,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "коробки з друком"
+    ]
+   },
+   {
+    "url": "/145kh145kh3-dlia-9-t-tsukerok-merry-christmas/",
+    "img": "/content/images/15/356x356l85nn0/59525595981466.jpg",
+    "name": "14,5х14,5х3 для 9-ть цукерок \"Merry Christmas\"",
+    "price": 43.4,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "konverti": {
+  "h1": "Конверти",
+  "pages": 2,
+  "items": [
+   {
+    "url": "/s6114-162-chervonyi/",
+    "img": "/content/images/15/356x356l85nn0/copy_s6114-162-fistshkovyi-24151582630692.jpg",
+    "name": "С6(15,4х11,3) червоний",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/s6154kh113-fistashkovyi/",
+    "img": "/content/images/14/356x356l85nn0/64567645933523.jpg",
+    "name": "С6(15,4х11,3) фісташковий",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/s6154kh113-svitlo-zelenyi/",
+    "img": "/content/images/13/356x356l85nn0/copy_s6114-162-rozhevyi-65548549931639.jpg",
+    "name": "С6(15,4х11,3) світло-зелений",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/s6154kh113-rozhevyi/",
+    "img": "/content/images/12/356x356l85nn0/78685776595261.jpg",
+    "name": "С6(15,4х11,3) рожевий",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/s6154kh113-biriuzovyi/",
+    "img": "/content/images/28/356x356l85nn0/id-53656739430760.jpg",
+    "name": "С6(15,4х11,3) бірюзовий",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/s6154kh113-zelenyi/",
+    "img": "/content/images/37/356x356l85nn0/34109441255546.jpg",
+    "name": "С6(15,4х11,3) зелений",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/s6154kh113-lilovyi/",
+    "img": "/content/images/38/356x356l85nn0/s6114-162-25539218686497.jpg",
+    "name": "С6(15,4х11,3) ліловий",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/s6154kh113-nebesno-blakytnyi/",
+    "img": "/content/images/39/356x356l85nn0/s6114-162id-35780500221179.jpg",
+    "name": "С6(15,4х11,3) небесно-блакитний",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/s6154kh113-fioletovyi/",
+    "img": "/content/images/40/356x356l85nn0/s6114-162id-41198121759916.jpg",
+    "name": "С6(15,4х11,3) фіолетовий",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/s6114-162-sapfirovyi/",
+    "img": "/content/images/11/356x356l85nn0/s6114-162-sapfirovyi-44810248872136.jpg",
+    "name": "С6(15,4х11,3) сапфіровий",
+    "price": 15.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/15kh8-1-buryi/",
+    "img": "/content/images/50/356x356l85nn0/77544089433937.jpeg",
+    "name": "15х8 бурий",
+    "price": 5.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "без стрічки"
+    ]
+   },
+   {
+    "url": "/15kh8-1-bilyi/",
+    "img": "/content/images/33/356x356l85nn0/58768676063780.jpeg",
+    "name": "15х8 білий",
+    "price": 5.0,
+    "old": null,
+    "avail": null,
+    "labels": [
+     "без стрічки"
+    ]
+   },
+   {
+    "url": "/148kh21-1-biriuzovyi/",
+    "img": "/content/images/31/356x356l85nn0/148kh21-1-biriuzovyi-82672265040451.jpg",
+    "name": "С5(22,9х16,2) бірюзовий",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/148kh21-1-zelenyi/",
+    "img": "/content/images/48/356x356l85nn0/148kh21-1-zelenyi-47159918418093.jpg",
+    "name": "С5(22,9х16,2) зелений",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/148kh21-1-fistashkovyi/",
+    "img": "/content/images/15/356x356l85nn0/148kh21-1-fistashkovyi-68216735378278.jpg",
+    "name": "С5(22,9х16,2) фісташковий",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/148kh21-1-lilovyi/",
+    "img": "/content/images/32/356x356l85nn0/148kh21-1-lilovyi-63159571781631.jpg",
+    "name": "А5(14,8х21) ліловий",
+    "price": 14.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/148kh21-1-fioletovyi/",
+    "img": "/content/images/49/356x356l85nn0/18982171453421.jpeg",
+    "name": "С5(22,9х16,2) фіолетовий",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/148kh21-1-chervonyi/",
+    "img": "/content/images/16/356x356l85nn0/148kh21-1-chervonyi-45619965895518.jpg",
+    "name": "С5(22,9х16,2) червоний",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/a5148kh21-nebesno-blakytnyi/",
+    "img": "/content/images/16/356x356l85nn0/a5148kh21-nebesno-blakytnyi-45607619216783.jpg",
+    "name": "С5(22,9х16,2) небесно-блакитний",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/a5148kh21-sapfirovyi/",
+    "img": "/content/images/17/356x356l85nn0/a5148kh21-sapfirovyi-61718993075476.jpg",
+    "name": "С5(22,9х16,2) сапфіровий",
+    "price": 20.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "lozhementy-z-kartonu": {
+  "h1": "Ложементи з картону",
+  "pages": 1,
+  "items": []
+ },
+ "lozhementy-z-porolonu": {
+  "h1": "Ложементи з поролону",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/lozhement-iz-porolonu-dlia-korobky-6kh6kh3-sm/6197/",
+    "img": "/content/images/48/356x356l85nn0/lozhement-iz-porolonu-dlia-korobky-6kh6kh3-sm6197-89001568685370.jpg",
+    "name": "Ложемент із поролону для коробки 6х6х3 см",
+    "price": 8.5,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/lozhement-iz-porolonu-dlia-korobky-7kh7kh3-sm/6199/",
+    "img": "/content/images/50/356x356l85nn0/lozhement-iz-porolonu-dlia-korobky-7kh7kh3-sm6199-94604003526853.jpg",
+    "name": "Ложемент із поролону для коробки 7х7х3 см",
+    "price": 8.5,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/lozhement-iz-porolonu-dlia-korobky-9kh9kh3-sm/6201/",
+    "img": "/content/images/2/356x356l85nn0/lozhement-iz-porolonu-dlia-korobky-9kh9kh3-smid-89080322524214.jpg",
+    "name": "Ложемент із поролону для коробки 9х9х3 см",
+    "price": 11.5,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "atlasni-strichky": {
+  "h1": "Атласні стрічки",
+  "pages": 2,
+  "items": [
+   {
+    "url": "/strichka-atlasna-bila/",
+    "img": "/content/images/3/356x356l85nn0/strichka-atlasna-bila-60903218849170.jpg",
+    "name": "Стрічка атласна біла №1",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-chorna/",
+    "img": "/content/images/4/356x356l85nn0/strichka-atlasna-chorna-73889740370249.jpg",
+    "name": "Стрічка атласна чорна №39",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-sira/",
+    "img": "/content/images/5/356x356l85nn0/strichka-atlasna-sira-21212455445674.jpg",
+    "name": "Стрічка атласна сіра №180",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-marsala/",
+    "img": "/content/images/7/356x356l85nn0/strichka-atlasna-marsala-34988046919082.jpg",
+    "name": "Стрічка атласна марсала №37",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-zhovta/",
+    "img": "/content/images/8/356x356l85nn0/strichka-atlasna-zhovta-30029766128960.jpg",
+    "name": "Стрічка атласна жовта №132",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-chervona/",
+    "img": "/content/images/9/356x356l85nn0/strichka-atlasna-chervona-74378399162678.jpg",
+    "name": "Стрічка атласна червона №26",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-koralova/",
+    "img": "/content/images/10/356x356l85nn0/strichka-atlasna-koralova-94850005486089.jpg",
+    "name": "Стрічка атласна коралова №181",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-malynova/",
+    "img": "/content/images/11/356x356l85nn0/strichka-atlasna-malynova-98487221204850.jpg",
+    "name": "Стрічка атласна рожева №190",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-miatna/",
+    "img": "/content/images/12/356x356l85nn0/strichka-atlasna-miatna-20537584951227.jpg",
+    "name": "Стрічка атласна м'ятна №181",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-persykova/",
+    "img": "/content/images/13/356x356l85nn0/strichka-atlasna-persykova-68061833789799.jpg",
+    "name": "Стрічка атласна персикова №7",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-pudrova/",
+    "img": "/content/images/14/356x356l85nn0/strichka-atlasna-pudrova-86507045492569.jpg",
+    "name": "Стрічка атласна пудрова троянда №41",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-buzkova/",
+    "img": "/content/images/24/356x356l85nn0/strichka-atlasna-buzkova-79066141897497.jpg",
+    "name": "Стрічка атласна бузкова №44",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-zoloto/",
+    "img": "/content/images/25/356x356l85nn0/strichka-atlasna-zoloto-66942626244258.jpg",
+    "name": "Стрічка атласна золото №53",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-synii/",
+    "img": "/content/images/26/356x356l85nn0/strichka-atlasna-synii-19646669847720.jpg",
+    "name": "Стрічка атласна синій №40",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-temno-zelena/",
+    "img": "/content/images/27/356x356l85nn0/strichka-atlasna-temno-zelena-60619102611748.jpg",
+    "name": "Стрічка атласна темно-зелена №56",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-fioletova/",
+    "img": "/content/images/28/356x356l85nn0/strichka-atlasna-fioletova-71417190471157.jpg",
+    "name": "Стрічка атласна фіолетова №182",
+    "price": 33.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-sira/5378/",
+    "img": "/content/images/29/356x356l85nn0/strichka-atlasna-sira5378-39047818640739.jpg",
+    "name": "Стрічка атласна графіт №59",
+    "price": 33.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-pudrova/6021/",
+    "img": "/content/images/22/356x356l85nn0/strichka-atlasna-pudrova6021-24803354363901.jpg",
+    "name": "Стрічка атласна пудрова №41",
+    "price": 33.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-blakytna-187/",
+    "img": "/content/images/26/356x356l85nn0/strichka-atlasna-blakytna-187-54639147061874.jpg",
+    "name": "Стрічка атласна блакитна №187",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/strichka-atlasna-zelena-19/",
+    "img": "/content/images/27/356x356l85nn0/strichka-atlasna-zelena-19-12000171125994.jpg",
+    "name": "Стрічка атласна зелена №19",
+    "price": 55.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "repsovi-strichky": {
+  "h1": "Репсові стрічки",
+  "pages": 1,
+  "items": []
+ },
+ "papir-tishiu": {
+  "h1": "Папір тішью",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/papir-tishiu/5944/",
+    "img": "/content/images/47/356x356l85nn0/papir-tishiu5944-77197577254149.jpg",
+    "name": "Папір тіш'ю(м'ятний)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiu/5945/",
+    "img": "/content/images/48/356x356l85nn0/papir-tishiu5945-89277034848210.jpg",
+    "name": "Папір тіш'ю(блакитний)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiubuzkova/",
+    "img": "/content/images/1/356x356l85nn0/papir-tishiubuzkova-98588562752709.jpg",
+    "name": "Папір тіш'ю(бузковий)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiuhirchychna/",
+    "img": "/content/images/2/356x356l85nn0/papir-tishiuhirchychna-26844077327161.jpg",
+    "name": "Папір тіш'ю(крафтовий)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiuzhovta/",
+    "img": "/content/images/3/356x356l85nn0/papir-tishiuzhovta-65797631924943.jpg",
+    "name": "Папір тіш'ю(жовтий)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiuzelena/",
+    "img": "/content/images/4/356x356l85nn0/papir-tishiuzelena-96136251589891.jpg",
+    "name": "Папір тіш'ю(зелений)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiukorychneva/",
+    "img": "/content/images/7/356x356l85nn0/papir-tishiukorychneva-69694018208325.jpg",
+    "name": "Папір тіш'ю(коричневий)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiupersykova/",
+    "img": "/content/images/12/356x356l85nn0/papir-tishiupersykova-95495616932419.jpg",
+    "name": "Папір тіш'ю(персиковий)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiusvitlo-rozheva/",
+    "img": "/content/images/14/356x356l85nn0/papir-tishiusvitlo-rozheva-41313116322492.jpg",
+    "name": "Папір тіш'ю(рожевий)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiusynia/",
+    "img": "/content/images/17/356x356l85nn0/papir-tishiusynia-96389851090326.jpg",
+    "name": "Папір тіш'ю(темно-синій)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiusira/",
+    "img": "/content/images/18/356x356l85nn0/papir-tishiusira-43911601542437.jpg",
+    "name": "Папір тіш'ю(сірий)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiusriblo/",
+    "img": "/content/images/19/356x356l85nn0/papir-tishiusriblo-11496632392851.jpg",
+    "name": "Папір тіш'ю(білий) 17гр/м2 Китай",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiuchervona/",
+    "img": "/content/images/21/356x356l85nn0/papir-tishiuchervona-98342604500950.jpg",
+    "name": "Папір тіш'ю(червоний)",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiuchornyi-kytai-17-hr-m2/",
+    "img": "/content/images/16/356x356l85nn0/25712225450535.jpg",
+    "name": "Папір тіш'ю(чорний) Китай 17 гр/м2",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/papir-tishiubordovyi-kytai-17-hr-m2/",
+    "img": "/content/images/17/356x356l85nn0/48571715258251.jpg",
+    "name": "Папір тіш'ю(бордовий) Китай 17 гр/м2",
+    "price": 4.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "dereviana-struzhka": {
+  "h1": "Дерев'яна стружка",
+  "pages": 1,
+  "items": []
+ },
+ "paperovyi-napovniuvach": {
+  "h1": "Паперовий наповнювач",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/napovniuvach-struzhka-paperova/",
+    "img": "/content/images/33/356x356l85nn0/napovniuvach-struzhka-paperova-36268518381089.jpg",
+    "name": "Наповнювач стружка паперова(50 гр)",
+    "price": 12.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/napovniuvach-struzhka-paperova50-hr/",
+    "img": "/content/images/34/356x356l85nn0/napovniuvach-struzhka-paperova50-hr-91256459889786.jpg",
+    "name": "Наповнювач стружка паперова(50 гр)",
+    "price": 12.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "bloknoty": {
+  "h1": "Блокноти",
+  "pages": 1,
+  "items": []
+ },
+ "stikery": {
+  "h1": "Стікери",
+  "pages": 1,
+  "items": [
+   {
+    "url": "/stikery-thank-you-5-sm/",
+    "img": "/content/images/26/356x356l85nn0/stikery-thank-you-5-sm-65456681271906.jpg",
+    "name": "Стікери \"Thank you\" 5 см",
+    "price": 65.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/stikery-you-are-beautiful-5-sm/",
+    "img": "/content/images/30/356x356l85nn0/stikery-you-are-beautiful-5-sm-87301750674058.png",
+    "name": "Стікери \"You are beautiful\" 5 см",
+    "price": 65.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   },
+   {
+    "url": "/stikery-made-in-ukraine-5-sm/",
+    "img": "/content/images/32/356x356l85nn0/stikery-made-in-ukraine-5-sm-71435381732599.png",
+    "name": "Стікери \"Made in Ukraine\" 5 см",
+    "price": 65.0,
+    "old": null,
+    "avail": null,
+    "labels": []
+   }
+  ]
+ },
+ "lystivky": {
+  "h1": "Листівки",
+  "pages": 1,
+  "items": []
+ },
+ "birky": {
+  "h1": "Бірки",
+  "pages": 1,
+  "items": []
+ }
+}
