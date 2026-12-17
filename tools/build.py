@@ -451,7 +451,7 @@ def page(*, path, title, desc, body, current="", depth=None, schema=None, og_ima
 <html lang="uk" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{BASE}}<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 {robots}
@@ -489,6 +489,8 @@ def page(*, path, title, desc, body, current="", depth=None, schema=None, og_ima
     if path == "":
         out = ROOT / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
+    base = """<script>document.write('<base href="'+(location.hostname.endsWith('github.io')?'/'+location.pathname.split('/')[1]+'/':'/')+'">')</script>""" if path == "404.html" else ""
+    doc = doc.replace("{BASE}", base)
     doc = re.sub(r"\n\s*\n", "\n", doc)
     out.write_text(doc, "utf-8")
     PAGES.append(path)
@@ -1126,7 +1128,7 @@ def build_thanks_404():
     body404 = f'''<section class="phead" style="padding-block:clamp(64px,10vw,140px)"><div class="wrap" style="text-align:center;display:grid;justify-items:center;gap:18px">
   <div style="width:140px">{glyph_svg("mbox", "#b88a5a")}</div>
   <h1 style="max-width:none">Цю сторінку не запакували</h1><p class="lead">Можливо, її перемістили під час оновлення сайту. Спробуйте каталог або головну.</p>
-  <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px"><a class="btn" href="/catalog/">До каталогу</a><a class="btn btn--ghost" href="/">На головну</a></div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px"><a class="btn" href="catalog/">До каталогу</a><a class="btn btn--ghost" href="./">На головну</a></div>
 </div></section>'''
     page(path="404.html", depth=0, title="Сторінку не знайдено | IdeaPack", desc="Сторінку не знайдено.", body=body404, noindex=True)
 
