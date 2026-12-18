@@ -801,6 +801,42 @@ HITS = ['22,8х6х3 пенал білий "So sweet" на 5-ть цукерок 
         '9х9х2,5 кришка+дно "Квітковий принт №1"', '15х12х5 самозбірна коробка-сумка "Україна сильна"',
         '14х11х3,3 пенал бежевий "So sweet" на 6-ть цукерок квітковий принт №2', '15х12х5 самозбірна коробка-сумка "Пташка"']
 
+
+# ---------------------------------------------------------------------------
+# Quick category icons (duotone line set: ink stroke + one green accent .a)
+# ---------------------------------------------------------------------------
+CAT_ICONS = {
+    "bumazhnye-pakety": '<rect class="a" x="17" y="25" width="14" height="8" rx="1.5"/><path d="M10 17h28l2 25H8z"/><path d="M18 21v-6a6 6 0 0 1 12 0v6"/>',
+    "pakety-kraft": '<path class="a" d="M20 37c0-7 4.5-10.5 10.5-10.5 0 6.5-4 10.5-10.5 10.5z"/><path d="M11 18h26l2 24H9z"/><path d="M18 21v-5.5c0-3.5 2.7-6.5 6-6.5s6 3 6 6.5V21" stroke-dasharray="2.2 2"/><path d="M20 37l6-6"/>',
+    "polietilenovi-paketi": '<rect class="a" x="18" y="11" width="12" height="5.5" rx="2.75"/><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M10 22h28" stroke-dasharray="2 3"/><path d="M15 27v9" opacity=".45"/>',
+    "pakuvannia-dlia-posylok": '<rect class="a" x="12" y="24" width="16" height="10" rx="1.5"/><rect x="7" y="10" width="34" height="30" rx="2.5"/><path d="M7 17h34"/><path d="M15 28h9M15 31h5"/>',
+    "korobky": '<path class="a" d="M24 6l16 8-16 8-16-8z"/><path d="M24 6l16 8v20l-16 8-16-8V14z"/><path d="M8 14l16 8 16-8M24 22v20"/><path d="M16 10l16 8"/>',
+    "konverti": '<rect x="6" y="12" width="36" height="26" rx="2.5"/><path d="M6 14.5l18 12.5 18-12.5"/><circle class="a" cx="24" cy="27" r="5"/>',
+    "lozhementy": '<rect class="a" x="11" y="19" width="11" height="12" rx="3"/><rect x="6" y="14" width="36" height="22" rx="3"/><rect x="26" y="19" width="11" height="12" rx="3"/><path d="M10 41h28"/>',
+    "druk-logotypu": '<rect class="a" x="11" y="23" width="26" height="6" rx="1.5"/><circle cx="24" cy="9.5" r="4"/><path d="M21.5 13.5h5V19h-5zM15 19h18l3 4H12z"/><path d="M8 40h32"/><path class="ln" d="M16 35h16"/>',
+}
+
+def cat_icon(key):
+    return f'<svg viewBox="0 0 48 48" aria-hidden="true">{CAT_ICONS[key]}</svg>'
+
+QUICK_CATS = ["bumazhnye-pakety", "pakety-kraft", "polietilenovi-paketi", "pakuvannia-dlia-posylok", "korobky", "konverti", "lozhementy"]
+
+def quick_cats(p):
+    gmap = {g[0]: g for g in GROUPS}
+    tiles = []
+    for i, slug in enumerate(QUICK_CATS):
+        _, name, _, subs = gmap[slug]
+        mp = min_price(group_products(slug, subs))
+        price = f"від {fmt_price(mp)} грн" if mp else "ціна за запитом"
+        if slug == "pakety-kraft": price = "від 121 грн за 100&nbsp;шт"
+        if slug == "polietilenovi-paketi": price = "від 160 грн за 50&nbsp;шт"
+        tiles.append(f'<a class="qc reveal" data-d="{min(i,4)}" href="{p}{slug}/"><span class="qc__ic">{cat_icon(slug)}</span><span class="qc__t"><b>{esc(name)}</b><span>{price}</span></span><span class="qc__go">{ic("arrow")}</span></a>')
+    tiles.append(f'<a class="qc qc--print reveal" data-d="4" href="{p}druk-logotypu/"><span class="qc__ic">{cat_icon("druk-logotypu")}</span><span class="qc__t"><b>Друк логотипу</b><span>тираж від 100&nbsp;шт</span></span><span class="qc__go">{ic("arrow")}</span></a>')
+    return f'''<section class="qcats-sec" aria-labelledby="qcats-t"><div class="wrap">
+  <div class="qcats-head"><h2 id="qcats-t">Популярні категорії</h2><a class="link" href="{p}catalog/">Усі 11 категорій {ic("arrow")}</a></div>
+  <nav class="qcats" aria-label="Популярні категорії">{"".join(tiles)}</nav>
+</div></section>'''
+
 def build_home():
     p = "./"
     # catalog index
@@ -851,6 +887,8 @@ def build_home():
     <div class="fact"><div><b>Гурт і роздріб</b><span>готове пакування в наявності</span></div></div>
   </div></div>
 </section>
+
+{quick_cats(p)}
 
 <section class="sec" id="shcho-potribno"><div class="wrap">
   <div class="sec-head"><div class="reveal"><span class="eyebrow">З чого почнемо</span><h2 class="h2">Що вам потрібно?</h2></div><p class="lead reveal" data-d="1" style="max-width:44ch">Оберіть свій сценарій — і за кілька кліків опинитесь там, де потрібно.</p></div>
